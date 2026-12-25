@@ -1,0 +1,9 @@
+user_agent,operator,used_for,type
+GPTBot,OpenAI,Collects training data,training
+OAI-SearchBot,OpenAI,Finds pages for ChatGPT search,search
+ChatGPT-User,OpenAI,Opens a page when a user asks ChatGPT about it,user request
+ClaudeBot,Anthropic,Collects training data,training
+Claude-SearchBot,Anthropic,Finds pages for Claude's search results,search
+PerplexityBot,Perplexity,Builds the index Perplexity answers from,search
+Google-Extended,Google,A robots.txt rule and not a separate crawler. Tells Google whether Gemini may use your content,training
+CCBot,Common Crawl,Builds an open web dataset that many models train on,training
